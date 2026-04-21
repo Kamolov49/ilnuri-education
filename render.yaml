@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: ilm-nuri-web
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 4 --timeout 120
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PGSSLMODE
+        value: require
+      - key: DEBUG
+        value: false
+      - key: ALLOWED_HOSTS
+        fromService:
+          type: web
+          name: ilm-nuri-web
+          property: hostnames
+      - key: ALLOWED_ORIGINS
+        fromService:
+          type: web
+          name: ilm-nuri-web
+          property: hostnames
+      - key: ADMIN_SECRET_PATH
+        generateValue: true
+      - key: DEFAULT_ADMIN_PASSWORD
+        generateValue: true
+      - key: DEFAULT_MANAGER_PASSWORD
+        generateValue: true
+      - key: DEFAULT_RECEPTIONIST_PASSWORD
+        generateValue: true

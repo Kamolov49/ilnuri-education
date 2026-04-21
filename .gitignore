@@ -1,0 +1,122 @@
+# ══════════════════════════════════════════════════════════
+# SECURITY - SENSITIVE FILES (NEVER COMMIT)
+# ══════════════════════════════════════════════════════════
+.env
+.env.local
+.env.production
+data.json
+*.log
+app.log
+instance/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ══════════════════════════════════════════════════════════
+# IDE & EDITORS
+# ══════════════════════════════════════════════════════════
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ══════════════════════════════════════════════════════════
+# VIRTUAL ENVIRONMENT
+# ══════════════════════════════════════════════════════════
+venv/
+env/
+ENV/
+.venv
+
+# ══════════════════════════════════════════════════════════
+# DATABASE FILES
+# ══════════════════════════════════════════════════════════
+*.sqlite3
+*.db
+*.sql
+migrations/
+
+# ══════════════════════════════════════════════════════════
+# UPLOADS & TEMP FILES
+# ══════════════════════════════════════════════════════════
+uploads/
+temp/
+tmp/
+*.tmp
+
+# ══════════════════════════════════════════════════════════
+# BACKUP FILES
+# ══════════════════════════════════════════════════════════
+*.bak
+*.backup
+*~
+app_before_supabase.py
+app.py.backup
+start.py
+init_supabase.py
+setup_security.py
+update_admin_routes.py
+
+# ══════════════════════════════════════════════════════════
+# BROKEN / TEMP FOLDERS
+# ══════════════════════════════════════════════════════════
+django_site/
+"{static"
+{static
+
+# ══════════════════════════════════════════════════════════
+# OS FILES
+# ══════════════════════════════════════════════════════════
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# ══════════════════════════════════════════════════════════
+# PYTHON
+# ══════════════════════════════════════════════════════════
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
+.pytest_cache/
+.hypothesis/
+
+# ══════════════════════════════════════════════════════════
+# DISTRIBUTION / PACKAGING
+# ══════════════════════════════════════════════════════════
+/dist/
+/build/
+*.egg-info/
+*.egg
+*.whl
+
+# ══════════════════════════════════════════════════════════
+# CREDENTIALS & SECRETS
+# ══════════════════════════════════════════════════════════
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# ══════════════════════════════════════════════════════════
+# NOTE: data.json contains admin passwords!
+# NEVER commit data.json to version control!
+# Use setup_security.py to generate secure credentials
+# ══════════════════════════════════════════════════════════
